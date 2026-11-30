@@ -8,9 +8,7 @@ name: Dependency submission
 # alerts.
 
 on:
-  push:
-    branches:
-      - master
+  workflow_dispatch:
 
 permissions: {}
 
